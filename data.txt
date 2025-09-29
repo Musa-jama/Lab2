@@ -1,0 +1,4 @@
+This is sample file content for Lab 2.
+It contains some text that will be read asynchronously using fs.promises.
+User: Musa Jama
+ID: 1
